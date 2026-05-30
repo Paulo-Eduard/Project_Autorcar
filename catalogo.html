@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<title>Catálogo</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+/* BOTÃO VOLTAR */
+.btn-voltar{
+    display:inline-block;
+    margin:15px;
+    padding:10px 20px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn-voltar:hover{
+    background:#0ea5e9;
+    transform:scale(1.05);
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Catálogo de Veículos</h1>
+</header>
+
+<!-- BOTÃO VOLTAR -->
+<a href="index.html" class="btn-voltar">
+⬅ Voltar
+</a>
+
+<section>
+
+<input
+type="text"
+placeholder="Pesquisar veículo..."
+id="pesquisa">
+
+<select id="marca">
+
+<option value="todas">Todas</option>
+<option value="BMW">BMW</option>
+<option value="Audi">Audi</option>
+<option value="Porsche">Porsche</option>
+
+</select>
+
+</section>
+
+<section id="lista-carros">
+<!-- carros aparecem aqui -->
+</section>
+
+<script src="js/catalogo.js"></script>
+
+</body>
+</html>
